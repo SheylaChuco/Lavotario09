@@ -19,3 +19,16 @@
 ![Catalogo](./docs/eliminar.png)
 ![Catalogo](./docs/editar-app.png)
 ![Catalogo](./docs/agregar-profile.png)
+
+
+## Alejandra Atanacio
+### Evidencia 1 — Creación del proyecto con Vite
+![Cap 1](docs/cap2.png)
+### Evidencia 2 — Proyecto corriendo en el navegador
+![Cap 2](docs/cap1.png)
+### Evidencia 3 - Edicion
+![Cap 3](docs/cap3.png)
+### Evidencia 4 — 
+![Cap 4](docs/cap4.png)
+### Evidencia 5  
+![Cap 5](docs/cap5.png)
